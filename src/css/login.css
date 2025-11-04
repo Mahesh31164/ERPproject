@@ -1,0 +1,134 @@
+.login{
+    width:100%;
+    height:100%;
+    display:flex;   
+    background:linear-gradient(to right, #72e9fe 0%, #ed73d8 100%);
+    margin:0;
+}
+
+.login .leftPanel{
+    width:400px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    flex:1;
+    color:rgb(241, 120, 120);
+}
+
+.login .rightPanel{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login .rightPanel .card{
+    width: 300px;
+    padding: 20px;
+    background: rgb(74, 204, 230);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+input{
+    width:100%;
+    height:30px;
+    padding:10px;
+    border-radius:5px;
+    border:1px solid rgb(127, 249, 13);
+    outline:none;
+}
+
+
+input:focus{
+    border:2px solid #41d0fb;
+}
+
+
+
+.login .leftPanel h2{
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+.login .leftPanel p{
+    font-size: 24px;
+}
+.login .rightPanel p span{
+    color: dodgerblue;
+    cursor: pointer;
+}
+
+.login .rightPanel .card button{
+    width:100%;
+    height:35px;
+    background:linear-gradient(to right, #101651 0%, #308bfb 100%);
+    border:none;
+    color:rgb(243, 133, 43);
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+.login .overlay{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: rgb(74, 204, 230);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ .login .overlay .signup{
+        width: 350px;
+        height: 500px;
+        background: rgb(172, 240, 153);
+        position: relative;
+        border-radius:5px;
+       display:flex;
+       flex-direction:column;
+       gap:5px;
+       padding:15px;
+
+    }
+    .login .overlay .signup .close{
+        border: none;
+        background: none;
+        cursor: pointer;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+    .login .overlay .signup label{
+        font-weight: bold;
+        margin: 10px;
+    }
+     .login .overlay .signup input{
+        height: 30px;
+        border: 1px solid#ccc;
+        border-radius: 2px;
+        font-size: 10px;
+     }
+     .login .overlay .signup input.focus{
+        border: 10px solid#ee81f2;
+
+     }
+     .login .overlay .signup .regButton{
+        background: none;
+         background:#667eea;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+    border-radius:2px;
+    height:35px;
+}
+
+.login .overlay .signup .regButton:hover{
+    background:#3557ef;
+}
+     
